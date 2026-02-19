@@ -44,9 +44,14 @@ php artisan migrate
 php artisan db:seed --class=TaskSeeder
 
 ## 🌐 API Endpoints
-GET /tasks — получить все задачи
-GET /tasks/{id} — получить задачу по ID
-POST /tasks — создать задачу (поля: title, description?, status?)
-PUT /tasks/{id} — полностью обновить задачу (все поля обязательны: title, description, status)
-PATCH /tasks/{id} — частично обновить задачу (хотя бы одно поле: title?, description?, status?)
-DELETE /tasks/{id} — удалить задачу
+**GET** `/tasks` — получить все задачи
+
+**GET** `/tasks/{id}` — получить задачу по ID
+
+**POST** `/tasks` — создать задачу (поля: `title`, `description?`, `status?`)
+
+**PUT** `/tasks/{id}` — полностью обновить задачу (все поля обязательны: `title`, `description`, `status`)
+
+**PATCH** `/tasks/{id}` — частично обновить задачу (хотя бы одно поле: `title?`, `description?`, `status?`)
+
+**DELETE** `/tasks/{id}` — удалить задачу
